@@ -770,6 +770,20 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
+    "id": "eiac-al-hoty---stanger-llc-testing-laboratories-accreditation-no",
+    "name": "Al Hoty - Stanger LLC Testing Laboratories Accreditation No. LB-TEST-165 Initial Accreditation Date Nov 22, 2017 | Kalba | United Arab Emirates Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-11-30",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
     "id": "eiac-al-hoty-stanger-laboratories-llc-testing-laboratories-accre",
     "name": "Al Hoty Stanger Laboratories LLC Testing Laboratories Accreditation No. LB-TEST-001 Initial Accreditation Date May 13, 2002 | Dubai | United Arab Emirates Active",
     "country": "",
@@ -2353,7 +2367,7 @@
   },
   {
     "id": "eiac-certificato-iwz---fzco-quality-management-systems-accredita",
-    "name": "CERTIFICATO IWZ - FZCO Quality Management Systems Accreditation No. CB-EMS-105 Initial Accreditation Date Feb 15, 2024 Dubai Silicon Oasis | Dubai Deira | United Arab Emirates Active",
+    "name": "CERTIFICATO IWZ - FZCO Quality Management Systems Accreditation No. CB-ISMS-105 Initial Accreditation Date Nov 25, 2025 Dubai Silicon Oasis | Dubai Deira | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
@@ -2395,7 +2409,7 @@
   },
   {
     "id": "eiac-cpg-certifications-llc-quality-management-systems-accredita",
-    "name": "CPG Certifications LLC Quality Management Systems Accreditation No. CB-OHSMS-095 Initial Accreditation Date Jul 25, 2023 BT15-24,15th Floor, Sheikh Khalifa Bin Zayed Road, Burjuman Business Tower, Al Mankhool - Dubai, U.A.E. | Dubai AL mankhool | United Arab Emirates Active",
+    "name": "CPG Certifications LLC Quality Management Systems Accreditation No. CB-BCMS-095 Initial Accreditation Date Aug 10, 2021 BT15-24,15th Floor, Sheikh Khalifa Bin Zayed Road, Burjuman Business Tower, Al Mankhool - Dubai, U.A.E. | Dubai AL mankhool | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
@@ -9562,6 +9576,20 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
+    "id": "eiac-s-e-r-t-occupational-safety-consultancy-llc-inspection-bodi",
+    "name": "S E R T OCCUPATIONAL SAFETY CONSULTANCY LLC Inspection Bodies Accreditation No. IB -272 Initial Accreditation Date Nov 11, 2026 | | United Arab Emirates Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-11-30",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
     "id": "eiac-safe-star-consultant-inspection-bodies-accreditation-no.-ib",
     "name": "SAFE STAR CONSULTANT Inspection Bodies Accreditation No. IB-003 Initial Accreditation Date Aug 03, 2005 AL YASMIN BUILDING,  OFFICE -312, DUBAI, UAE | DUBAI HOR AL ANZ | United Arab Emirates Active",
     "country": "",
@@ -11383,7 +11411,7 @@
   },
   {
     "id": "eiac-viscount-quality-certifications-quality-management-systems-",
-    "name": "Viscount Quality Certifications Quality Management Systems Accreditation No. CB-OHSMS-076 Initial Accreditation Date Dec 21, 2017 M-11, Dar Al Maha Building, Abu Hail Road, Hor Al Anz East | Dubai Middle East | United Arab Emirates Active",
+    "name": "Viscount Quality Certifications Quality Management Systems Accreditation No. CB-BCMS-076 Initial Accreditation Date Jul 21, 2026 M-11, Dar Al Maha Building, Abu Hail Road, Hor Al Anz East | Dubai Middle East | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
