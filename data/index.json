@@ -4340,20 +4340,6 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
-    "id": "eiac-energy-engineering-international-facilities-services-l.l.c-",
-    "name": "Energy Engineering International Facilities Services L.L.C Inspection Bodies Accreditation No. IB-200 Initial Accreditation Date May 04, 2021 Level 13, Tower C, CG Mall, King Faisal Street | Sharjah Al Nud | United Arab Emirates Active",
-    "country": "",
-    "cc": null,
-    "scopes": [],
-    "accs": [
-      "EIAC"
-    ],
-    "status": "Accredited",
-    "lastVerified": "2026-12-05",
-    "site": "",
-    "evidence": "https://eiac.gov.ae/directory"
-  },
-  {
     "id": "eiac-enspek-inspection-and-audit-services-l.l.c-s.p.c-abu-dhabi-",
     "name": "Enspek Inspection and Audit Services-L.L.C-S.P.C-Abu Dhabi Inspection Bodies Accreditation No. IB-208 Initial Accreditation Date Apr 07, 2022 Suite No: 31 | Better-Home Business Center | Tower-1 | Al Mazyad Mall Abu Dhabi | United Arab Emirates | abu dhabi Abdudhabi | United Arab Emirates Active",
     "country": "",
@@ -10206,20 +10192,6 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
-    "id": "eiac-saudi-industrial-inspection-services-co.-ltd-inspection-bod",
-    "name": "Saudi Industrial Inspection Services Co. Ltd Inspection Bodies Accreditation No. IB-062 Initial Accreditation Date Sep 10, 2014 | Al Khobar | Saudi Arabia Active",
-    "country": "",
-    "cc": null,
-    "scopes": [],
-    "accs": [
-      "EIAC"
-    ],
-    "status": "Accredited",
-    "lastVerified": "2026-12-05",
-    "site": "",
-    "evidence": "https://eiac.gov.ae/directory"
-  },
-  {
     "id": "eiac-scalesius-calibration-l.l.c-calibration-laboratories-accred",
     "name": "Scalesius Calibration L.L.C Calibration Laboratories Accreditation No. LB-CAL-107 Initial Accreditation Date Feb 12, 2026 | | United Arab Emirates Active",
     "country": "",
@@ -11676,8 +11648,8 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
-    "id": "eiac-united-registrar-of-systems-me-fzc-environmental-management",
-    "name": "United Registrar of Systems ME FZC Environmental Management Systems Accreditation No. CB-EMS-020 Initial Accreditation Date Apr 05, 2010 Q1-09, SAIF Plus, SAIF Zone, Sharjah / 103, 104 Speedex Centre, Salahuddin Road, Deira, Dubai | Sharjah Sharjah | United Arab Emirates Active",
+    "id": "eiac-united-registrar-of-systems-me-fzc-facility-management-syst",
+    "name": "United Registrar of Systems ME FZC Facility Management Systems Accreditation No. CB-FMMS-020 Initial Accreditation Date Nov 13, 2023 Q1-09, SAIF Plus, SAIF Zone, Sharjah / 103, 104 Speedex Centre, Salahuddin Road, Deira, Dubai | Sharjah Sharjah | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
@@ -11690,8 +11662,8 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
-    "id": "eiac-united-registrar-of-systems-me-fzc-quality-management-syste",
-    "name": "United Registrar of Systems ME FZC Quality Management Systems Accreditation No. CB-QMS-020 Initial Accreditation Date Nov 23, 2021 Q1-09, SAIF Plus, SAIF Zone, Sharjah / 103, 104 Speedex Centre, Salahuddin Road, Deira, Dubai | Sharjah Sharjah | United Arab Emirates Active",
+    "id": "eiac-united-registrar-of-systems-me-fzc-food-safety-management-s",
+    "name": "United Registrar of Systems ME FZC Food Safety Management Systems HACCP Accreditation No. CB-HACCP-020 Initial Accreditation Date Apr 05, 2010 Q1-09, SAIF Plus, SAIF Zone, Sharjah / 103, 104 Speedex Centre, Salahuddin Road, Deira, Dubai | Sharjah Sharjah | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
