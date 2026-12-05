@@ -9002,20 +9002,6 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
-    "id": "eiac-prompt-calibration-and-instrumentation-equipment-trading-ll",
-    "name": "PROMPT CALIBRATION AND INSTRUMENTATION EQUIPMENT TRADING LLC Calibration Laboratories Accreditation No. LB-CAL-060 Initial Accreditation Date Dec 06, 2017 AL Sarab Commercial Center, Musaffah-14, Plot No 70, | Abu Dhabi Musaffah | United Arab Emirates Active",
-    "country": "",
-    "cc": null,
-    "scopes": [],
-    "accs": [
-      "EIAC"
-    ],
-    "status": "Accredited",
-    "lastVerified": "2026-12-05",
-    "site": "",
-    "evidence": "https://eiac.gov.ae/directory"
-  },
-  {
     "id": "eiac-psn-lifesciences-international-fz-llc-testing-laboratories-",
     "name": "PSN Lifesciences International FZ-LLC Testing Laboratories Accreditation No. LB-TEST-139 Initial Accreditation Date Apr 19, 2016 | Dubai | United Arab Emirates Active",
     "country": "",
@@ -9578,20 +9564,6 @@
   {
     "id": "eiac-qualitas-material-testing-laboratories-testing-laboratories",
     "name": "Qualitas Material Testing Laboratories Testing Laboratories Accreditation No. LB-TEST-216 Initial Accreditation Date Jan 22, 2020 | Abu Dhabi | United Arab Emirates Active",
-    "country": "",
-    "cc": null,
-    "scopes": [],
-    "accs": [
-      "EIAC"
-    ],
-    "status": "Accredited",
-    "lastVerified": "2026-12-05",
-    "site": "",
-    "evidence": "https://eiac.gov.ae/directory"
-  },
-  {
-    "id": "eiac-quality-international-certificate-issuing-services-llc-insp",
-    "name": "Quality International Certificate Issuing Services LLC Inspection Bodies Accreditation No. IB-125 Initial Accreditation Date Feb 06, 2017 | Abu Dhabi | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
