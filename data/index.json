@@ -5054,6 +5054,20 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
+    "id": "eiac-global-vision-safety-consultancy-llc-calibration-laboratori",
+    "name": "Global Vision Safety Consultancy LLC Calibration Laboratories Accreditation No. LB-CAL-110 Initial Accreditation Date Nov 20, 2026 | | United Arab Emirates Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-12-07",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
     "id": "eiac-grand-infinity-medical-center-llc-(branch)-medical-laborato",
     "name": "Grand Infinity Medical Center LLC (Branch) Medical Laboratories Accreditation No. LB-MED-345 Initial Accreditation Date Apr 21, 2026 | | United Arab Emirates Active",
     "country": "",
@@ -9732,6 +9746,20 @@
   {
     "id": "eiac-riyadh-geotechnical-&-foundations-company-(rgf)-testing-lab",
     "name": "Riyadh Geotechnical & Foundations Company (RGF) Testing Laboratories Accreditation No. LB-TEST-074 Initial Accreditation Date Jan 07, 2013 | Hofuf | Saudi Arabia Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-12-07",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
+    "id": "eiac-royal-phoenix-clinic-medical-laboratories-accreditation-no.",
+    "name": "Royal Phoenix clinic Medical Laboratories Accreditation No. LB-MED-358 Initial Accreditation Date Nov 09, 2026 | | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
