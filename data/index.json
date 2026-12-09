@@ -1792,22 +1792,8 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
-    "id": "eiac-astron-certification-l.l.c,-abu-dhabi-environmental-managem",
-    "name": "Astron Certification L.L.C, Abu Dhabi Environmental Management Systems Accreditation No. CB-EMS-090 Initial Accreditation Date Jul 29, 2019 | AbuDhabi | United Arab Emirates Active",
-    "country": "",
-    "cc": null,
-    "scopes": [],
-    "accs": [
-      "EIAC"
-    ],
-    "status": "Accredited",
-    "lastVerified": "2026-12-09",
-    "site": "",
-    "evidence": "https://eiac.gov.ae/directory"
-  },
-  {
-    "id": "eiac-astron-certification-l.l.c,-abu-dhabi-occupational-health-&",
-    "name": "Astron Certification L.L.C, Abu Dhabi Occupational Health & Safety Management Systems Accreditation No. CB-OHSMS-090 Initial Accreditation Date Jul 29, 2019 | AbuDhabi | United Arab Emirates Active",
+    "id": "eiac-astron-certification-l.l.c,-abu-dhabi-quality-management-sy",
+    "name": "Astron Certification L.L.C, Abu Dhabi Quality Management Systems Accreditation No. CB-QMS-090 Initial Accreditation Date Jul 29, 2019 | AbuDhabi | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
@@ -3180,6 +3166,20 @@
   {
     "id": "eiac-dalma-island-hospital-laboratory-pure-lab-group-medical-lab",
     "name": "Dalma Island hospital Laboratory-Pure Lab Group Medical Laboratories Accreditation No. LB-MED-289 Initial Accreditation Date May 31, 2024 | Al Dhafra | United Arab Emirates Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-12-09",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
+    "id": "eiac-danat-al-khaleej-for-safety-consultancy-inspection-bodies-a",
+    "name": "Danat Al Khaleej for Safety Consultancy Inspection Bodies Accreditation No. IB-198 Initial Accreditation Date May 04, 2021 | Dubai | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
@@ -9312,6 +9312,20 @@
   {
     "id": "eiac-prime-medical-center-l.l.c-medical-laboratories-accreditati",
     "name": "Prime Medical Center L.L.C Medical Laboratories Accreditation No. LB-MED-261 Initial Accreditation Date Nov 21, 2022 | Dubai | United Arab Emirates Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-12-09",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
+    "id": "eiac-prime-medical-center,-sheikh-zayed-road-l.l.c-medical-labor",
+    "name": "Prime Medical Center, Sheikh Zayed Road L.L.C Medical Laboratories Accreditation No. LB-MED-361 Initial Accreditation Date Nov 19, 2026 | | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
