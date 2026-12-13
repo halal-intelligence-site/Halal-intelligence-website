@@ -1,19 +1,5 @@
 [
   {
-    "id": "eiac-a.r.y-gold-laboratory-testing-laboratories-accreditation-no",
-    "name": "A.R.Y Gold Laboratory Testing Laboratories Accreditation No. LB-TEST-167 Initial Accreditation Date Dec 14, 2017 Ground Floor, ARY Building | Dubai Deira | United Arab Emirates Active",
-    "country": "",
-    "cc": null,
-    "scopes": [],
-    "accs": [
-      "EIAC"
-    ],
-    "status": "Accredited",
-    "lastVerified": "2026-12-13",
-    "site": "",
-    "evidence": "https://eiac.gov.ae/directory"
-  },
-  {
     "id": "eiac-a2a-safety-consultants-co.-l.l.c-inspection-bodies-accredit",
     "name": "A2A Safety Consultants Co. L.L.C Inspection Bodies Accreditation No. IB-239 Initial Accreditation Date Dec 05, 2024 Naser Ahmed Saeed Mohamed Alawadhi Building, Al Garhoud | Dubai Al Garhoud | United Arab Emirates Active",
     "country": "",
@@ -1442,20 +1428,6 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
-    "id": "eiac-aqualis-inspection-services-inspection-bodies-accreditation",
-    "name": "Aqualis Inspection Services Inspection Bodies Accreditation No. IB-185 Initial Accreditation Date Jun 14, 2020 | Al Qusais | United Arab Emirates Active",
-    "country": "",
-    "cc": null,
-    "scopes": [],
-    "accs": [
-      "EIAC"
-    ],
-    "status": "Accredited",
-    "lastVerified": "2026-12-13",
-    "site": "",
-    "evidence": "https://eiac.gov.ae/directory"
-  },
-  {
     "id": "eiac-arab-center-for-engineering-studies-l.l.c-testing-laborator",
     "name": "Arab Center for Engineering Studies L.L.C Testing Laboratories Accreditation No. LB-TEST-006 Initial Accreditation Date Aug 23, 2003 | Dubai | United Arab Emirates Active",
     "country": "",
@@ -1792,8 +1764,22 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
-    "id": "eiac-astron-certification-l.l.c,-abu-dhabi-quality-management-sy",
-    "name": "Astron Certification L.L.C, Abu Dhabi Quality Management Systems Accreditation No. CB-QMS-090 Initial Accreditation Date Jul 29, 2019 | AbuDhabi | United Arab Emirates Active",
+    "id": "eiac-astron-certification-l.l.c,-abu-dhabi-environmental-managem",
+    "name": "Astron Certification L.L.C, Abu Dhabi Environmental Management Systems Accreditation No. CB-EMS-090 Initial Accreditation Date Jul 29, 2019 | AbuDhabi | United Arab Emirates Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-12-13",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
+    "id": "eiac-astron-certification-l.l.c,-abu-dhabi-occupational-health-&",
+    "name": "Astron Certification L.L.C, Abu Dhabi Occupational Health & Safety Management Systems Accreditation No. CB-OHSMS-090 Initial Accreditation Date Jul 29, 2019 | AbuDhabi | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
