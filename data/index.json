@@ -938,6 +938,20 @@
     "evidence": "https://eiac.gov.ae/directory"
   },
   {
+    "id": "eiac-al-noor-south-polyclinic-dwc-llc-medical-laboratories-accre",
+    "name": "Al Noor South Polyclinic DWC LLC Medical Laboratories Accreditation No. LB-MED-363 Initial Accreditation Date Nov 20, 2026 | | United Arab Emirates Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-12-17",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
     "id": "eiac-al-qassimi-hospital-laboratory-/-purelab-north-llc-–-purela",
     "name": "Al Qassimi Hospital Laboratory / PureLab North LLC – PureLab Group Medical Laboratories Accreditation No. LB-MED-218 Initial Accreditation Date Jul 09, 2020 Wasit Street | Mughaidir Suburb Al Khezamia   Sharjah | United Arab Emirates | Sharjah Sharjah | United Arab Emirates Active",
     "country": "",
@@ -1416,6 +1430,20 @@
   {
     "id": "eiac-aqua-wave-sports-services-llc-cb-persons-certification-accr",
     "name": "Aqua Wave Sports Services LLC CB Persons certification Accreditation No. CB-PRS-037 Initial Accreditation Date May 06, 2026 | | United Arab Emirates Active",
+    "country": "",
+    "cc": null,
+    "scopes": [],
+    "accs": [
+      "EIAC"
+    ],
+    "status": "Accredited",
+    "lastVerified": "2026-12-17",
+    "site": "",
+    "evidence": "https://eiac.gov.ae/directory"
+  },
+  {
+    "id": "eiac-aqualis-inspection-services-inspection-bodies-accreditation",
+    "name": "Aqualis Inspection Services Inspection Bodies Accreditation No. IB-185 Initial Accreditation Date Jun 14, 2020 | Al Qusais | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
@@ -8905,7 +8933,7 @@
   },
   {
     "id": "eiac-oryx-industries-fzc--sharjah-testing-laboratories-accredita",
-    "name": "ORYX INDUSTRIES FZC- Sharjah Testing Laboratories Accreditation No. LB-TEST-302 Initial Accreditation Date Nov 17, 2026 | | United Arab Emirates Active",
+    "name": "ORYX INDUSTRIES FZC- Sharjah Testing Laboratories Accreditation No. LB-TEST-302 Initial Accreditation Date Nov 17, 2026 P.O. Box: 42421, Hamriyah Free Zone Phase 1, Sharjah, UAE | Sharjah Hamriyah Free Zone P | United Arab Emirates Active",
     "country": "",
     "cc": null,
     "scopes": [],
