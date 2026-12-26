@@ -28,7 +28,7 @@ def parse_html_table(url: str, acc_tag: str, selector: Optional[str] = None, cou
         name = row.get("name") or row.get("certification body") or row.get("cb") or cells[0]
         country = row.get("country") or row.get("location") or ""
         site = row.get("website") or ""
-        status = row.get("status") or "Accredited"
+        status = row.get("status") or "Unknown"
 
         scopes = []
         for k in ("scope", "scopes", "category", "scheme"):
