@@ -52,10 +52,10 @@ jobs:
 
       - name: Commit if data changed
         run: |
-          if [[ -n "$(git status --porcelain data/index.json)" ]]; then
+          if [[ -n "$(git status --porcelain data/index.json data/pending-review.json data/import-report.json)" ]]; then
             git config user.name "halalintel-bot"
             git config user.email "bot@users.noreply.github.com"
-            git add data/index.json
+            git add data/index.json data/pending-review.json data/import-report.json
             git commit -m "data: refresh $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             git push
             echo "Changes pushed."

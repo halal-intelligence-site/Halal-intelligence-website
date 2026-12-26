@@ -22,7 +22,7 @@ def parse_pdf_directory(url: str, acc_tag: str) -> List[Dict]:
             "cc": None,
             "scopes": [],
             "accs": [acc_tag],
-            "status": "Accredited",
+            "status": "Unknown",
             "site": site,
             "evidence": url
         }))

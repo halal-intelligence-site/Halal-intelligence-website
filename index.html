@@ -26,7 +26,7 @@
       background: white;
       box-shadow: 0 2px 4px rgba(0,0,0,0.1);
     }
-    .filters select {
+    .filters select, .filters input {
       padding: 0.5rem;
       border: 1px solid #ccc;
       border-radius: 4px;
@@ -42,7 +42,7 @@
       border-radius: 8px;
       box-shadow: 0 1px 3px rgba(0,0,0,0.1);
     }
-    .hcb-card h3 {
+    .hcb-card h2 {
       margin: 0 0 0.5rem 0;
       color: #2c3e50;
     }
@@ -51,19 +51,27 @@
 <body>
   <header>
     <h1>Halal Intelligence</h1>
-    <p>Find & Verify Accredited Halal Certification Bodies</p>
+    <p>Browse reviewed Halal certification-body records</p>
   </header>
 
   <!-- Filters -->
-  <div class="filters">
-    <select id="filter-country"></select>
-    <select id="filter-body"></select>
-    <select id="filter-status"></select>
-    <select id="filter-scope"></select>
+  <div class="filters" role="search" aria-label="Directory filters">
+    <label>Search <input id="filter-query" type="search" placeholder="Body, country or scope" disabled /></label>
+    <label>Country <select id="filter-country" disabled><option>All countries</option></select></label>
+    <label>Authority <select id="filter-body" disabled><option>All authorities</option></select></label>
+    <label>Recorded status <select id="filter-status" disabled><option>All recorded statuses</option></select></label>
+    <label>Scope <select id="filter-scope" disabled><option>All scopes</option></select></label>
   </div>
 
+  <main style="padding: 1rem;">
+    <p>Records describe the listed authority and scope. Check the linked authority evidence for current status. A body listing does not authenticate an individual certificate.</p>
+    <p id="directory-message" role="status" aria-live="polite">Loading directory…</p>
+    <p id="review-notice"></p>
+    <button id="retry-loading" type="button" hidden>Retry loading</button>
   <!-- Results -->
   <div id="results"></div>
+  </main>
+  <noscript>JavaScript is required to load and search the directory.</noscript>
 
   <!-- JS -->
   <script src="assets/main.js"></script>

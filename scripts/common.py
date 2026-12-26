@@ -1,7 +1,6 @@
-import os, time, json, hashlib
-from datetime import datetime
+import os, time, json, hashlib, tempfile
+from datetime import datetime, timezone
 from typing import Dict, Any, List
-import requests
 
 CACHE_DIR = ".cache"
 os.makedirs(CACHE_DIR, exist_ok=True)
@@ -11,6 +10,7 @@ def _sig_path(url: str) -> str:
     return os.path.join(CACHE_DIR, hashlib.sha1(url.encode("utf-8")).hexdigest() + ".sig")
 
 def head_signature(url: str, timeout=20) -> str:
+    import requests
     r = requests.head(url, headers=HEADERS, timeout=timeout, allow_redirects=True)
     return (r.headers.get("ETag") or r.headers.get("Last-Modified") or str(int(time.time())))
 
@@ -26,30 +26,46 @@ def changed_since_last(url: str) -> bool:
     return False
 
 def get_html(url: str, timeout=30) -> str:
+    import requests
     r = requests.get(url, headers=HEADERS, timeout=timeout)
     r.raise_for_status()
     return r.text
 
 def get_bytes(url: str, timeout=60) -> bytes:
+    import requests
     r = requests.get(url, headers=HEADERS, timeout=timeout)
     r.raise_for_status()
     return r.content
 
 def normalize_record(x: Dict[str, Any]) -> Dict[str, Any]:
     return {
+        **x,
         "id": x.get("id"),
         "name": x.get("name"),
         "country": x.get("country"),
         "cc": x.get("cc"),
         "scopes": sorted(list(set(x.get("scopes", [])))),
         "accs": sorted(list(set(x.get("accs", [])))),
-        "status": x.get("status", "Accredited"),
-        "lastVerified": x.get("lastVerified") or datetime.utcnow().date().isoformat(),
+        "status": x.get("status") or "Unknown",
+        "lastVerified": x.get("lastVerified"),
+        "retrievedAt": x.get("retrievedAt") or datetime.now(timezone.utc).isoformat(),
+        "reviewStatus": x.get("reviewStatus") or "pending",
         "site": x.get("site") or "",
         "evidence": x.get("evidence") or ""
     }
 
-def write_json(path: str, data: List[Dict[str, Any]]):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+def write_json(path: str, data: Any):
+    directory = os.path.dirname(path) or "."
+    os.makedirs(directory, exist_ok=True)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=directory,
+                                         delete=False) as f:
+            temporary = f.name
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(temporary, path)
+    finally:
+        if temporary and os.path.exists(temporary):
+            os.unlink(temporary)
